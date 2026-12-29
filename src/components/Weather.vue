@@ -18,7 +18,7 @@
 </template>
 
 <script setup>
-import { getAdcode, getWeather, getOtherWeather } from "@/api";
+import { getWeather, getOtherWeather } from "@/api";
 import { Error } from "@icon-park/vue-next";
 
 // 高德开发者 Key
@@ -71,7 +71,7 @@ const getWeatherData = async () => {
       };
     } else {
       // 获取 Adcode
-      const adCode = await getAdcode(mainKey);
+      const adCode = { city: "长沙市", adcode: "430100", infocode: "10000" };
       console.log(adCode);
       if (adCode.infocode !== "10000") {
         throw "地区查询失败";
