@@ -50,9 +50,9 @@ const siteUrl = computed(() => {
   return url.split(".");
 });
 
-// 简介区域文字
+const getGreeting = () => {   const hour = new Date().getHours();   if (hour >= 5 && hour < 11) return "早上好";   if (hour >= 11 && hour < 14) return "中午好";   if (hour >= 14 && hour < 18) return "下午好";   if (hour >= 18 && hour < 23) return "晚上好";   return "夜深了"; }; // 简介区域文字
 const descriptionText = reactive({
-  hello: import.meta.env.VITE_DESC_HELLO,
+  hello: getGreeting(),
   text: import.meta.env.VITE_DESC_TEXT,
 });
 
