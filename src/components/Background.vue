@@ -45,7 +45,7 @@ const changeBg = (type) => {
   } else if (type == 2) {
     bgUrl.value = "https://api.vvhan.com/api/wallpaper/views";
   } else if (type == 3) {
-    const covers = ["https://esaimg.cdn1.vip/i/6b34f7342ebdc_1798633268.webp", "https://esaimg.cdn1.vip/i/6b34f73470a0c_1798633268.webp", "https://esaimg.cdn1.vip/i/6b34f736d8a1d_1798633270.webp", "https://esaimg.cdn1.vip/i/6b34f737b5ab7_1798633271.webp"]; bgUrl.value = covers[Math.floor(Math.random() * covers.length)];
+    const desktopCovers = ["https://esaimg.cdn1.vip/i/6b34f7342ebdc_1798633268.webp", "https://esaimg.cdn1.vip/i/6b34f73470a0c_1798633268.webp", "https://esaimg.cdn1.vip/i/6b34f736d8a1d_1798633270.webp", "https://esaimg.cdn1.vip/i/6b34f737b5ab7_1798633271.webp"]; const mobileCovers = ["https://esaimg.cdn1.vip/i/6b350289943ae_1798636169.webp", "https://esaimg.cdn1.vip/i/6b35028920612_1798636169.webp", "https://esaimg.cdn1.vip/i/6b35028edd25b_1798636174.webp", "https://esaimg.cdn1.vip/i/6b35028c9d69d_1798636172.webp"]; const covers = window.innerWidth <= 768 ? mobileCovers : desktopCovers; bgUrl.value = covers[Math.floor(Math.random() * covers.length)];
   }
 };
 
