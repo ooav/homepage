@@ -45,7 +45,7 @@ const changeBg = (type) => {
   } else if (type == 2) {
     bgUrl.value = "https://api.vvhan.com/api/wallpaper/views";
   } else if (type == 3) {
-    bgUrl.value = window.innerWidth > 768 ? "https://t.mwm.moe/pc" : "https://t.mwm.moe/mp";
+    const covers = ["https://esaimg.cdn1.vip/i/6b34f7342ebdc_1798633268.webp", "https://esaimg.cdn1.vip/i/6b34f73470a0c_1798633268.webp", "https://esaimg.cdn1.vip/i/6b34f736d8a1d_1798633270.webp", "https://esaimg.cdn1.vip/i/6b34f737b5ab7_1798633271.webp"]; bgUrl.value = covers[Math.floor(Math.random() * covers.length)];
   }
 };
 
